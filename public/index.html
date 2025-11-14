@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Download your free guide and unlock valuable insights from our YouTube channel">
+    <meta name="keywords" content="free pdf, guide, youtube, download">
+    <meta name="author" content="">
+
+    <title>Free Guide - Get Your PDF Now</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="bg-gradient"></div>
+    <div class="bg-circles">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+    </div>
+
+    <!-- Main Container -->
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <!-- Badge -->
+                <div class="badge">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 14L3 11.5V5.5L8 3L13 5.5V11.5L8 14Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Free Download</span>
+                </div>
+
+                <!-- Headline -->
+                <h1 class="headline">
+                    Get Your Free Guide &<br>
+                    <span class="gradient-text">Unlock Valuable Insights</span>
+                </h1>
+
+                <!-- Subheadline -->
+                <p class="subheadline">
+                    Access our comprehensive PDF guide packed with actionable strategies and proven techniques.
+                    Join thousands of subscribers who are already transforming their results.
+                </p>
+
+                <!-- Benefits -->
+                <div class="benefits">
+                    <div class="benefit-item">
+                        <svg class="check-icon" viewBox="0 0 20 20" fill="none">
+                            <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Step-by-step actionable strategies</span>
+                    </div>
+                    <div class="benefit-item">
+                        <svg class="check-icon" viewBox="0 0 20 20" fill="none">
+                            <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Real-world examples and case studies</span>
+                    </div>
+                    <div class="benefit-item">
+                        <svg class="check-icon" viewBox="0 0 20 20" fill="none">
+                            <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Exclusive tips not shared on YouTube</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form Card -->
+            <div class="form-card">
+                <div class="form-header">
+                    <h2>Download Your Free Guide</h2>
+                    <p>Enter your email to get instant access</p>
+                </div>
+
+                <form id="subscribeForm" class="subscribe-form">
+                    <div class="form-group">
+                        <label for="firstName" class="form-label">First Name (Optional)</label>
+                        <input
+                            type="text"
+                            id="firstName"
+                            name="firstName"
+                            class="form-input"
+                            placeholder="John"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lastName" class="form-label">Last Name (Optional)</label>
+                        <input
+                            type="text"
+                            id="lastName"
+                            name="lastName"
+                            class="form-input"
+                            placeholder="Doe"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email Address *</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            class="form-input"
+                            placeholder="john@example.com"
+                            required
+                        >
+                    </div>
+
+                    <button type="submit" class="submit-btn" id="submitBtn">
+                        <span class="btn-text">Get My Free Guide</span>
+                        <span class="btn-loader" style="display: none;">
+                            <svg class="spinner" viewBox="0 0 24 24">
+                                <circle class="spinner-circle" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3" fill="none"/>
+                            </svg>
+                        </span>
+                    </button>
+
+                    <p class="form-footer">
+                        <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor">
+                            <path d="M6 0C2.7 0 0 2.7 0 6s2.7 6 6 6 6-2.7 6-6-2.7-6-6-6zm0 10.8c-2.6 0-4.8-2.2-4.8-4.8S3.4 1.2 6 1.2s4.8 2.2 4.8 4.8-2.2 4.8-4.8 4.8z"/>
+                            <path d="M7.8 5.4L5.4 3V6.6l2.4-2.4z"/>
+                        </svg>
+                        We respect your privacy. Unsubscribe at any time.
+                    </p>
+                </form>
+
+                <!-- Success Message (Hidden by default) -->
+                <div id="successMessage" class="success-message" style="display: none;">
+                    <div class="success-icon">
+                        <svg viewBox="0 0 52 52">
+                            <circle class="success-circle" cx="26" cy="26" r="25" fill="none"/>
+                            <path class="success-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+                        </svg>
+                    </div>
+                    <h3>Success! Check Your Email</h3>
+                    <p>Your download is ready. Click the button below to get your free guide.</p>
+                    <a href="#" id="downloadLink" class="download-btn">Download PDF Now</a>
+                </div>
+
+                <!-- Error Message (Hidden by default) -->
+                <div id="errorMessage" class="error-message" style="display: none;">
+                    <p id="errorText"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Proof / Stats -->
+        <section class="stats">
+            <div class="stat-item">
+                <div class="stat-number">10,000+</div>
+                <div class="stat-label">Downloads</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <div class="stat-number">4.9/5</div>
+                <div class="stat-label">Rating</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Pages</div>
+            </div>
+        </section>
+
+        <!-- Optional: YouTube Video Section -->
+        <section class="video-section" style="display: none;">
+            <h2 class="section-title">Watch the Overview</h2>
+            <div class="video-container">
+                <!-- Replace with your YouTube video ID -->
+                <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
+                    title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Your Brand. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://youtube.com/@yourchannel" target="_blank" rel="noopener noreferrer">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M19.615 6.184c-.233-1.011-.92-1.806-1.788-2.073C16.165 3.676 10 3.676 10 3.676s-6.165 0-7.827.435c-.868.267-1.555 1.062-1.788 2.073C0 7.847 0 10.323 0 10.323s0 2.477.385 4.139c.233 1.011.92 1.806 1.788 2.073 1.662.435 7.827.435 7.827.435s6.165 0 7.827-.435c.868-.267 1.555-1.062 1.788-2.073.385-1.662.385-4.139.385-4.139s0-2.476-.385-4.139zM8 13.323V7.323l5.227 3z"/>
+                    </svg>
+                    YouTube
+                </a>
+                <a href="mailto:contact@youremail.com">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="/js/main.js"></script>
+</body>
+</html>

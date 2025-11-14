@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Builder - InstantPage Pro</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/builder.css">
+</head>
+<body>
+    <div class="builder-container">
+        <!-- Sidebar -->
+        <aside class="builder-sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <svg class="logo-icon" viewBox="0 0 32 32">
+                        <rect width="32" height="32" rx="6" fill="url(#grad)"/>
+                        <path d="M10 19L16 13L22 19" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M10 13L16 7L22 13" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+                        <defs>
+                            <linearGradient id="grad" x1="0" y1="0" x2="32" y2="32">
+                                <stop offset="0%" stop-color="#6366f1"/>
+                                <stop offset="100%" stop-color="#8b5cf6"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span>Builder</span>
+                </div>
+            </div>
+
+            <div class="sidebar-content">
+                <div class="customization-panel">
+                    <h3 class="panel-title">Customize Your Page</h3>
+
+                    <div class="form-section">
+                        <label class="form-label">Headline</label>
+                        <textarea id="headline" class="form-input" rows="2" placeholder="Your headline here">Get Your Free Guide &
+Unlock Valuable Insights</textarea>
+                    </div>
+
+                    <div class="form-section">
+                        <label class="form-label">Subheadline</label>
+                        <textarea id="subheadline" class="form-input" rows="3" placeholder="Your subheadline">Access our comprehensive PDF guide packed with actionable strategies and proven techniques.</textarea>
+                    </div>
+
+                    <div class="form-section">
+                        <label class="form-label">Brand Name</label>
+                        <input type="text" id="brandName" class="form-input" placeholder="Your Brand">
+                    </div>
+
+                    <div class="form-section">
+                        <label class="form-label">YouTube Channel URL</label>
+                        <input type="url" id="youtubeUrl" class="form-input" placeholder="https://youtube.com/@yourchannel">
+                    </div>
+
+                    <div class="form-section">
+                        <label class="form-label">Primary Color</label>
+                        <div class="color-picker-group">
+                            <input type="color" id="primaryColor" class="color-input" value="#6366f1">
+                            <input type="text" class="form-input form-input-sm" value="#6366f1" readonly>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <label class="form-label">Secondary Color</label>
+                        <div class="color-picker-group">
+                            <input type="color" id="secondaryColor" class="color-input" value="#10b981">
+                            <input type="text" class="form-input form-input-sm" value="#10b981" readonly>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-block" onclick="applyCustomizations()">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M13 4L6 11L3 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Apply Changes
+                    </button>
+                </div>
+            </div>
+
+            <div class="sidebar-footer">
+                <button class="btn btn-outline btn-block" onclick="exportProject()">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M8 12V2M8 12L11 9M8 12L5 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M2 14h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    Export Code
+                </button>
+                <button class="btn btn-primary btn-block" onclick="deployProject()">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M8 2L14 5V11L8 14L2 11V5L8 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    </svg>
+                    Deploy
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Preview Area -->
+        <main class="builder-main">
+            <div class="builder-toolbar">
+                <div class="toolbar-left">
+                    <button class="toolbar-btn" onclick="window.location.href='/'">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M15 10H5M5 10L9 6M5 10L9 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Back
+                    </button>
+                    <span class="toolbar-separator"></span>
+                    <span class="template-name" id="templateName">YouTube PDF Landing</span>
+                </div>
+
+                <div class="toolbar-right">
+                    <div class="device-toggle">
+                        <button class="device-btn active" data-device="desktop" onclick="setDevice('desktop')">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <rect x="2" y="3" width="16" height="11" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M7 17h6M10 14v3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <button class="device-btn" data-device="tablet" onclick="setDevice('tablet')">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <rect x="4" y="2" width="12" height="16" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                                <circle cx="10" cy="15" r="0.5" fill="currentColor"/>
+                            </svg>
+                        </button>
+                        <button class="device-btn" data-device="mobile" onclick="setDevice('mobile')">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <rect x="6" y="2" width="8" height="16" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                                <circle cx="10" cy="15.5" r="0.5" fill="currentColor"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="preview-container">
+                <div class="preview-frame" id="previewFrame" data-device="desktop">
+                    <iframe id="preview" src="about:blank" frameborder="0"></iframe>
+                </div>
+
+                <div class="generation-overlay" id="generationOverlay" style="display: none;">
+                    <div class="generation-content">
+                        <div class="spinner-large"></div>
+                        <h3>Generating Your Landing Page</h3>
+                        <p id="generationStatus">Initializing...</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/builder.js"></script>
+</body>
+</html>
